@@ -13,6 +13,9 @@ import urllib.parse
 
 MAX_CATALOG_BYTES = 16 * 1024 * 1024
 MAX_PAYLOAD_ENTRIES = 4096
+MAX_ICONS_BYTES = 4 * 1024 * 1024
+MAX_ICON_KEY_BYTES = 127
+MAX_ICON_URI_CHARS = 12288
 
 REQUIRED_ENTRY_KEYS = (
     "id",
@@ -28,6 +31,42 @@ REQUIRED_ENTRY_KEYS = (
 
 ID_RE = re.compile(r"^[a-z0-9._-]+$")
 SHA256_HEX_RE = re.compile(r"^[0-9a-f]{64}$")
+ICON_DATA_URI_RE = re.compile(r"^data:image/(png|jpeg|svg\+xml);base64,[A-Za-z0-9+/=]+$")
+
+
+def validate_icons_file(path: Path, referenced_keys: set[str]) -> list[str]:
+    """Validate an icons.json catalog against PS5 Payload Manager constraints."""
+    errors: list[str] = []
+    if not path.exists():
+        return [f"Icons file does not exist: {path}"]
+
+    raw_bytes = path.read_bytes()
+    if len(raw_bytes) >= MAX_ICONS_BYTES:
+        errors.append(f"Icons catalog size {len(raw_bytes)} bytes exceeds limit (< {MAX_ICONS_BYTES}).")
+
+    try:
+        data = json.loads(raw_bytes.decode("utf-8"))
+    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+        return [f"Invalid UTF-8/JSON in {path}: {exc}"]
+
+    icons = data.get("icons") if isinstance(data, dict) else None
+    if not isinstance(icons, dict):
+        return [f"{path}: top-level 'icons' must be a JSON object."]
+
+    if len(icons) > MAX_PAYLOAD_ENTRIES:
+        errors.append(f"{path}: icon count {len(icons)} exceeds {MAX_PAYLOAD_ENTRIES}.")
+
+    for key, uri in icons.items():
+        if not isinstance(key, str) or not key or len(key.encode("utf-8")) > MAX_ICON_KEY_BYTES:
+            errors.append(f"{path}: invalid icon key {key!r} (must be 1..127 UTF-8 bytes).")
+        if not isinstance(uri, str) or len(uri) > MAX_ICON_URI_CHARS or not ICON_DATA_URI_RE.fullmatch(uri):
+            errors.append(f"{path}: invalid data URI for key {key!r}.")
+
+    for ref_key in sorted(referenced_keys):
+        if ref_key not in icons:
+            errors.append(f"{path}: missing referenced icon_key {ref_key!r}.")
+
+    return errors
 
 
 def validate_catalog_file(path: Path) -> list[str]:
@@ -66,6 +105,7 @@ def validate_catalog_file(path: Path) -> list[str]:
         )
 
     seen_ids: set[str] = set()
+    referenced_icon_keys: set[str] = set()
 
     for idx, entry in enumerate(payloads):
         prefix = f"payloads[{idx}]"
@@ -121,6 +161,26 @@ def validate_catalog_file(path: Path) -> list[str]:
                 errors.append(
                     f"{prefix}: 'checksum' must be 64 lowercase hex chars ({checksum!r})."
                 )
+
+        if "icon_key" in entry and entry["icon_key"] is not None:
+            icon_key = entry["icon_key"]
+            if (
+                not isinstance(icon_key, str)
+                or not icon_key
+                or len(icon_key.encode("utf-8")) > MAX_ICON_KEY_BYTES
+            ):
+                errors.append(
+                    f"{prefix}: 'icon_key' must be 1..127 UTF-8 bytes ({icon_key!r})."
+                )
+            else:
+                referenced_icon_keys.add(icon_key)
+
+    icons_url = data.get("icons_url")
+    if icons_url is not None:
+        if not isinstance(icons_url, str) or not icons_url.strip():
+            errors.append("Top-level 'icons_url' must be a non-empty string when present.")
+        elif not icons_url.startswith(("http://", "https://")):
+            errors.extend(validate_icons_file(path.parent / icons_url, referenced_icon_keys))
 
     return errors
 

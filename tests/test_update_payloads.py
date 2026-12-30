@@ -400,6 +400,39 @@ class UpdatePayloadsTests(unittest.TestCase):
         parsed = json.loads(out1)
         self.assertEqual([p["id"] for p in parsed["payloads"]], ["beta", "alpha"])
 
+    def test_icons_url_and_icon_key_passthrough(self) -> None:
+        sources_config = {
+            "name": "Feed",
+            "icons_url": "icons.json",
+            "sources": [
+                {
+                    "repo": "owner/a",
+                    "id": "alpha",
+                    "name": "Alpha",
+                    "filename": "a.elf",
+                    "icon_key": "custom-hen",
+                }
+            ],
+        }
+        release = {
+            "tag_name": "v1.0",
+            "published_at": "2026-12-01T00:00:00Z",
+            "draft": False,
+            "prerelease": False,
+            "assets": [
+                {
+                    "name": "a.elf",
+                    "browser_download_url": "https://example.com/a.elf",
+                    "digest": "sha256:" + ("9" * 64),
+                }
+            ],
+        }
+        with patch.object(update_payloads, "fetch_latest_release", return_value=release):
+            catalog = update_payloads.build_catalog(sources_config)
+
+        self.assertEqual(catalog["icons_url"], "icons.json")
+        self.assertEqual(catalog["payloads"][0]["icon_key"], "custom-hen")
+
 
 if __name__ == "__main__":
     unittest.main()

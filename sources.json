@@ -1,5 +1,6 @@
 {
   "name": "Custom PS5 Payloads",
+  "icons_url": "icons.json",
   "sources": [
     {
       "repo": "https://github.com/eymenhuda/elnino-autoloader",
@@ -7,6 +8,7 @@
       "name": "El Nino Autoloader",
       "filename": "elnino-autoloader.elf",
       "category": "Autoloaders",
+      "icon_key": "custom-autoloader",
       "description": "PS5 autoloader installer payload.",
       "include": ["*.elf"],
       "exclude": ["*debug*"]
@@ -17,6 +19,7 @@
       "name": "ViceTuner",
       "filename": "vicetuner.elf",
       "category": "Utilities",
+      "icon_key": "custom-tuner",
       "description": "PS5 system tuning and configuration utility.",
       "include": ["*.elf"],
       "exclude": ["*debug*"]
@@ -27,6 +30,7 @@
       "name": "AniketosHEN",
       "filename": "aniketoshen-2.elf",
       "category": "System & Jailbreak",
+      "icon_key": "custom-hen",
       "description": "AniketosHEN PS5 homebrew enabler.",
       "include": ["*.elf"],
       "exclude": ["*debug*"]
@@ -37,6 +41,7 @@
       "name": "nexHEN (PS5)",
       "filename": "nexhen-ps5.elf",
       "category": "System & Jailbreak",
+      "icon_key": "custom-hen",
       "description": "PS5 homebrew enabler with native toolbox, instant plugins, and patches.",
       "include": ["*ps5*.elf"],
       "exclude": ["*ps4*", "*debug*"]
@@ -47,6 +52,7 @@
       "name": "kstuff-ng (Fenix46 FW 14.xx)",
       "filename": "kstuff-fenix46-14xx.elf",
       "category": "System & Jailbreak",
+      "icon_key": "custom-kstuff-14",
       "description": "Fenix46 kstuff-ng build targeting PS5 firmware 14.xx.",
       "include": ["*.elf"],
       "exclude": ["*debug*"]
@@ -59,6 +65,7 @@
           "id": "echostretch-kstuff-ng-14xx",
           "name": "kstuff-ng (FW 14.00-14.42)",
           "filename": "kstuff-ng-14xx.elf",
+          "icon_key": "custom-kstuff-14",
           "description": "EchoStretch kstuff-ng build targeting PS5 firmware 14.00-14.42.",
           "match": ["*14xx*.elf", "*14.xx*.elf", "*1400*.elf", "*14.00*.elf"],
           "exclude": ["*debug*"]
@@ -67,6 +74,7 @@
           "id": "echostretch-kstuff-ng",
           "name": "kstuff-ng (FW <=13.60)",
           "filename": "kstuff.elf",
+          "icon_key": "custom-kstuff",
           "description": "EchoStretch kstuff-ng build targeting PS5 firmware up to 13.60.",
           "match": ["*.elf"],
           "exclude": ["*14xx*", "*14.xx*", "*1400*", "*14.00*", "*debug*"]
@@ -79,6 +87,7 @@
       "name": "kstuff-ng (Pharaoh2k)",
       "filename": "kstuff-ng-p2k.elf",
       "category": "System & Jailbreak",
+      "icon_key": "custom-kstuff",
       "description": "Pharaoh2k kstuff-ng PS5 payload.",
       "include": ["*.elf"],
       "exclude": ["*debug*"]

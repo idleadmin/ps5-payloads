@@ -310,6 +310,13 @@ def build_entry(
         "author": owner,
     }
 
+    icon_key = rule.get("icon_key") or source_defaults.get("icon_key")
+    if isinstance(icon_key, str) and icon_key.strip():
+        clean_icon_key = icon_key.strip()
+        if len(clean_icon_key.encode("utf-8")) > 127:
+            raise ValueError(f"icon_key exceeds 127 UTF-8 bytes: {clean_icon_key!r}")
+        entry["icon_key"] = clean_icon_key
+
     checksum = resolve_checksum(asset, entry_id=entry_id, version=version, cache_by_id=cache_by_id)
     if checksum and SHA256_HEX_RE.fullmatch(checksum):
         entry["checksum"] = checksum
@@ -456,10 +463,14 @@ def build_catalog(
         )
     )
 
-    return {
+    catalog: dict[str, Any] = {
         "name": catalog_name,
-        "payloads": entries,
     }
+    icons_url = sources_config.get("icons_url")
+    if isinstance(icons_url, str) and icons_url.strip():
+        catalog["icons_url"] = icons_url.strip()
+    catalog["payloads"] = entries
+    return catalog
 
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:

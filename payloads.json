@@ -1,5 +1,6 @@
 {
   "name": "Custom PS5 Payloads",
+  "icons_url": "icons.json",
   "payloads": [
     {
       "id": "elnino-autoloader",
@@ -11,6 +12,7 @@
       "description": "PS5 autoloader installer payload.",
       "category": "Autoloaders",
       "author": "eymenhuda",
+      "icon_key": "custom-autoloader",
       "checksum": "43b17b3bb177713469310ce7c7891b03273a78bf4c33eb5971d2440b1b028e81"
     },
     {
@@ -23,6 +25,7 @@
       "description": "AniketosHEN PS5 homebrew enabler.",
       "category": "System & Jailbreak",
       "author": "Andrew-dll",
+      "icon_key": "custom-hen",
       "checksum": "109dcf096d64789ba963259ffae987e2fe6ff29e661e8889f86aac35f821c9a1"
     },
     {
@@ -35,6 +38,7 @@
       "description": "Fenix46 kstuff-ng build targeting PS5 firmware 14.xx.",
       "category": "System & Jailbreak",
       "author": "Fenix46",
+      "icon_key": "custom-kstuff-14",
       "checksum": "01d2ae7ef4a1b4249bb17ac0ae6a6339cd2733dcc59860184d3a61b0f771a0ee"
     },
     {
@@ -47,6 +51,7 @@
       "description": "EchoStretch kstuff-ng build targeting PS5 firmware 14.00-14.42.",
       "category": "System & Jailbreak",
       "author": "EchoStretch",
+      "icon_key": "custom-kstuff-14",
       "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002"
     },
     {
@@ -59,6 +64,7 @@
       "description": "EchoStretch kstuff-ng build targeting PS5 firmware up to 13.60.",
       "category": "System & Jailbreak",
       "author": "EchoStretch",
+      "icon_key": "custom-kstuff",
       "checksum": "6dc551d67cbdf35fcaa5bf7f6f23c69e41b0304ebad8f32c5c5a19f1563663e3"
     },
     {
@@ -71,6 +77,7 @@
       "description": "Pharaoh2k kstuff-ng PS5 payload.",
       "category": "System & Jailbreak",
       "author": "Pharaoh2k",
+      "icon_key": "custom-kstuff",
       "checksum": "1d159290460f1701d7f35a5871ed5e28db05f7d7f0705471a773aa7a2da05a3d"
     },
     {
@@ -83,6 +90,7 @@
       "description": "PS5 homebrew enabler with native toolbox, instant plugins, and patches.",
       "category": "System & Jailbreak",
       "author": "ItsJokerZz",
+      "icon_key": "custom-hen",
       "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04"
     },
     {
@@ -95,6 +103,7 @@
       "description": "PS5 system tuning and configuration utility.",
       "category": "Utilities",
       "author": "HSgod",
+      "icon_key": "custom-tuner",
       "checksum": "ec3637ce619dadb31b15e117c5bb8e8ac5e974dfebf4fa6d5f79ea151549447c"
     }
   ]
