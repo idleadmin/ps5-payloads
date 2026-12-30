@@ -120,6 +120,8 @@ def validate_catalog_file(path: Path) -> list[str]:
         entry_id = entry.get("id")
         if not isinstance(entry_id, str) or not ID_RE.fullmatch(entry_id):
             errors.append(f"{prefix}: invalid 'id' ({entry_id!r}); must match ^[a-z0-9._-]+$.")
+        elif entry_id == "pldmgr":
+            errors.append(f"{prefix}: 'id' cannot be 'pldmgr' (reserved for official repository).")
         elif entry_id in seen_ids:
             errors.append(f"{prefix}: duplicate 'id' ({entry_id!r}).")
         else:

@@ -9,6 +9,7 @@ on:
       - main
     paths:
       - "sources.json"
+      - "icons.json"
       - "scripts/**"
       - "tests/**"
       - ".github/workflows/update-payloads.yml"
