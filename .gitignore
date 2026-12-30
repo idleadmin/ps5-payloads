@@ -1,0 +1,28 @@
+# Byte-compiled / Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments & local secrets
+.env
+.env.*
+.venv/
+venv/
+env/
+
+# Preparation & agent handoff files
+AGENT_BRIEF.md
+
+# Editor / IDE / OS artifacts
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+*.bak
+*.orig
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
