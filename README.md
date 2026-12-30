@@ -15,11 +15,12 @@ Every 3 hours (and on configuration changes to `main`), GitHub Actions queries t
   https://idleadmin.github.io/ps5-payloads/payloads.json
   ```
 
-## Tracked Repositories (7 Repos, 8 Entries)
+## Tracked Repositories (8 Repos, 9 Entries)
 
 | Repository | Catalog ID(s) | Pinned Filename(s) | Notes |
 |---|---|---|---|
 | [`eymenhuda/elnino-autoloader`](https://github.com/eymenhuda/elnino-autoloader) | `elnino-autoloader` | `elnino-autoloader.elf` | Autoloader installer |
+| [`amrly02/elnino-autoloader`](https://github.com/amrly02/elnino-autoloader) | `amrly02-elnino-autoloader` | `amrly02-elnino-autoloader.elf` | Autoloader installer (amrly02 fork) |
 | [`HSgod/ViceTuner`](https://github.com/HSgod/ViceTuner) | `vicetuner` | `vicetuner.elf` | Also publishes standalone [`repo.json`](https://raw.githubusercontent.com/HSgod/ViceTuner/main/repo.json) |
 | [`Andrew-dll/AniketosHEN_2.0`](https://github.com/Andrew-dll/AniketosHEN_2.0) | `aniketoshen-2` | `aniketoshen-2.elf` | Stable ID/filename across releases |
 | [`ItsJokerZz/nexHEN`](https://github.com/ItsJokerZz/nexHEN) | `nexhen-ps5` | `nexhen-ps5.elf` | Filtered to PS5 `.elf` binary only |

@@ -16,6 +16,19 @@
       "checksum": "43b17b3bb177713469310ce7c7891b03273a78bf4c33eb5971d2440b1b028e81"
     },
     {
+      "id": "amrly02-elnino-autoloader",
+      "name": "El Nino Autoloader (amrly02)",
+      "filename": "amrly02-elnino-autoloader.elf",
+      "url": "https://github.com/amrly02/elnino-autoloader/releases/download/v1.0/elnino-autoloader-installer_v1.0.elf",
+      "version": "v1.0",
+      "last_update": "2026-12-25",
+      "description": "amrly02 fork of the PS5 elnino-autoloader payload.",
+      "category": "Autoloaders",
+      "author": "amrly02",
+      "icon_key": "Elnino-Autoloader",
+      "checksum": "d8a896f624f47184c7f614ea5c4341498b66f651d9db1799daa9c09412413d71"
+    },
+    {
       "id": "aniketoshen-2",
       "name": "AniketosHEN",
       "filename": "aniketoshen-2.elf",

@@ -14,6 +14,17 @@
       "exclude": ["*debug*"]
     },
     {
+      "repo": "https://github.com/amrly02/elnino-autoloader",
+      "id": "amrly02-elnino-autoloader",
+      "name": "El Nino Autoloader (amrly02)",
+      "filename": "amrly02-elnino-autoloader.elf",
+      "category": "Autoloaders",
+      "icon_key": "Elnino-Autoloader",
+      "description": "amrly02 fork of the PS5 elnino-autoloader payload.",
+      "include": ["*.elf"],
+      "exclude": ["*debug*"]
+    },
+    {
       "repo": "https://github.com/HSgod/ViceTuner",
       "id": "vicetuner",
       "name": "ViceTuner",
