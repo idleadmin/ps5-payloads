@@ -6,14 +6,14 @@
       "id": "elnino-autoloader",
       "name": "El Nino Autoloader",
       "filename": "elnino-autoloader.elf",
-      "url": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.7/eymenhuda-elninoautoloader.elf",
-      "version": "elnino-v1.0.7",
-      "last_update": "2026-12-27",
+      "url": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.8/eymenhuda-elninoautoloader.elf",
+      "version": "elnino-v1.0.8",
+      "last_update": "2026-12-31",
       "description": "PS5 autoloader installer payload.",
       "category": "Autoloaders",
       "author": "eymenhuda",
       "icon_key": "Elnino-Autoloader",
-      "checksum": "43b17b3bb177713469310ce7c7891b03273a78bf4c33eb5971d2440b1b028e81"
+      "checksum": "040af33f27016ddb3806b93dc70aaa7d64ff3d4b1d8e77122a06902c3e5ff157"
     },
     {
       "id": "amrly02-elnino-autoloader",
@@ -110,14 +110,14 @@
       "id": "flan-saves",
       "name": "Flan Saves",
       "filename": "flan-saves.elf",
-      "url": "https://github.com/0xFlan/flan-saves/releases/download/v1.6.1/flan-saves.elf",
-      "version": "v1.6.1",
-      "last_update": "2026-12-30",
+      "url": "https://github.com/0xFlan/flan-saves/releases/download/v1.7.0/flan-saves.elf",
+      "version": "v1.7.0",
+      "last_update": "2026-12-31",
       "description": "PS5 save manager and USB save installer payload.",
       "category": "Utilities",
       "author": "0xFlan",
       "icon_key": "flan-saves",
-      "checksum": "a09ce06c4a84f44b69f60e3a723d75651d69cd4bcd8d498be309f8cf1de1ab4b"
+      "checksum": "eed19ad6793ffb6a3acf076d3de8c6af8508eb3fbbe4239089f34ad8cfcae11c"
     },
     {
       "id": "vicetuner",
