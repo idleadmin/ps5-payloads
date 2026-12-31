@@ -84,14 +84,14 @@
       "id": "pharaoh2k-kstuff-ng-p2k",
       "name": "kstuff-ng (Pharaoh2k)",
       "filename": "kstuff-ng-p2k.elf",
-      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.3/kstuff-ng-p2k-1.06.3.elf",
-      "version": "v1.06-p2k.3",
-      "last_update": "2026-12-29",
+      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff.elf",
+      "version": "v1.06-p2k.4",
+      "last_update": "2026-12-31",
       "description": "Pharaoh2k kstuff-ng PS5 payload.",
       "category": "System & Jailbreak",
       "author": "Pharaoh2k",
       "icon_key": "kstuff-ng",
-      "checksum": "1d159290460f1701d7f35a5871ed5e28db05f7d7f0705471a773aa7a2da05a3d"
+      "checksum": "0e1b1097e49b51db41ab5c0ecfa62b7b36c64f1e89eca4a83be5c038034e3b31"
     },
     {
       "id": "nexhen-ps5",
