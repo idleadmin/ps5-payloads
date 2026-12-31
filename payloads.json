@@ -107,6 +107,19 @@
       "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04"
     },
     {
+      "id": "flan-saves",
+      "name": "Flan Saves",
+      "filename": "flan-saves.elf",
+      "url": "https://github.com/0xFlan/flan-saves/releases/download/v1.6.1/flan-saves.elf",
+      "version": "v1.6.1",
+      "last_update": "2026-12-30",
+      "description": "PS5 save manager and USB save installer payload.",
+      "category": "Utilities",
+      "author": "0xFlan",
+      "icon_key": "flan-saves",
+      "checksum": "a09ce06c4a84f44b69f60e3a723d75651d69cd4bcd8d498be309f8cf1de1ab4b"
+    },
+    {
       "id": "vicetuner",
       "name": "ViceTuner",
       "filename": "vicetuner.elf",

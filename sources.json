@@ -102,6 +102,17 @@
       "description": "Pharaoh2k kstuff-ng PS5 payload.",
       "include": ["*.elf"],
       "exclude": ["*debug*"]
+    },
+    {
+      "repo": "https://github.com/0xFlan/flan-saves",
+      "id": "flan-saves",
+      "name": "Flan Saves",
+      "filename": "flan-saves.elf",
+      "category": "Utilities",
+      "icon_key": "flan-saves",
+      "description": "PS5 save manager and USB save installer payload.",
+      "include": ["*.elf"],
+      "exclude": ["*debug*"]
     }
   ]
 }

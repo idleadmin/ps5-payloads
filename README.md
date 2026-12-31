@@ -15,7 +15,7 @@ Every 3 hours (and on configuration changes to `main`), GitHub Actions queries t
   https://idleadmin.github.io/ps5-payloads/payloads.json
   ```
 
-## Tracked Repositories (8 Repos, 9 Entries)
+## Tracked Repositories (9 Repos, 10 Entries)
 
 | Repository | Catalog ID(s) | Pinned Filename(s) | Notes |
 |---|---|---|---|
@@ -27,6 +27,7 @@ Every 3 hours (and on configuration changes to `main`), GitHub Actions queries t
 | [`Fenix46/kstuff-ng-14.xx`](https://github.com/Fenix46/kstuff-ng-14.xx) | `fenix46-kstuff-ng-14xx` | `kstuff-fenix46-14xx.elf` | Pinned filename avoids `kstuff.elf` collision |
 | [`EchoStretch/kstuff-ng`](https://github.com/EchoStretch/kstuff-ng) | `echostretch-kstuff-ng-14xx`, `echostretch-kstuff-ng` | `kstuff-ng-14xx.elf`, `kstuff.elf` | Ordered `assets[]` rules for FW 14.xx and <=13.60 |
 | [`Pharaoh2k/kstuff-ng-p2k`](https://github.com/Pharaoh2k/kstuff-ng-p2k) | `pharaoh2k-kstuff-ng-p2k` | `kstuff-ng-p2k.elf` | Normalized from `/releases` URL |
+| [`0xFlan/flan-saves`](https://github.com/0xFlan/flan-saves) | `flan-saves` | `flan-saves.elf` | PS5 save manager and USB save installer |
 
 > **Note:** Only **stable** releases (`draft: false`, `prerelease: false` via `/releases/latest`) are included. Repositories that only have prereleases or drafts are skipped with a warning until a stable release is published.
 
