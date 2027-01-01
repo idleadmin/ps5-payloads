@@ -45,14 +45,14 @@
       "id": "fenix46-kstuff-ng-14xx",
       "name": "kstuff-ng (Fenix46 FW 14.xx)",
       "filename": "kstuff-fenix46-14xx.elf",
-      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.9/kstuff.elf",
-      "version": "v0.1.9",
-      "last_update": "2026-12-30",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.2.0/kstuff.elf",
+      "version": "v0.2.0",
+      "last_update": "2026-12-31",
       "description": "Fenix46 kstuff-ng build targeting PS5 firmware 14.xx.",
       "category": "System & Jailbreak",
       "author": "Fenix46",
       "icon_key": "kstuff-ng-14xx",
-      "checksum": "c5bcd8141fb73ff896644a597ef502380f4c5a3631ca7032f7b27b13a111117b"
+      "checksum": "07805360bf759b0761520ba1f90ba7e32347a8776b5739edc49318e1af162e68"
     },
     {
       "id": "echostretch-kstuff-ng-14xx",
@@ -84,14 +84,14 @@
       "id": "pharaoh2k-kstuff-ng-p2k",
       "name": "kstuff-ng (Pharaoh2k)",
       "filename": "kstuff-ng-p2k.elf",
-      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff-ng-p2k-1.06.4.elf",
-      "version": "v1.06-p2k.4",
-      "last_update": "2026-12-31",
+      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.5/kstuff-ng-p2k-1.06.5.elf",
+      "version": "v1.06-p2k.5",
+      "last_update": "2027-01-01",
       "description": "Pharaoh2k kstuff-ng PS5 payload.",
       "category": "System & Jailbreak",
       "author": "Pharaoh2k",
       "icon_key": "kstuff-ng",
-      "checksum": "641ddeeef7ba2db8627874e73d2392121690eeed76d84ee203a7d26092cd6838"
+      "checksum": "525a4442100db8cf5ff9b1b32470554d205b5510a7243d945cffb85f3282281b"
     },
     {
       "id": "nexhen-ps5",
@@ -110,14 +110,14 @@
       "id": "flan-saves",
       "name": "Flan Saves",
       "filename": "flan-saves.elf",
-      "url": "https://github.com/0xFlan/flan-saves/releases/download/v1.7.0/flan-saves.elf",
-      "version": "v1.7.0",
+      "url": "https://github.com/0xFlan/flan-saves/releases/download/v1.7.1/flan-saves.elf",
+      "version": "v1.7.1",
       "last_update": "2026-12-31",
       "description": "PS5 save manager and USB save installer payload.",
       "category": "Utilities",
       "author": "0xFlan",
       "icon_key": "flan-saves",
-      "checksum": "eed19ad6793ffb6a3acf076d3de8c6af8508eb3fbbe4239089f34ad8cfcae11c"
+      "checksum": "436a1c8ec025ff66668fc2512f8cff5142eca97933bb2aa6a147fc7975c9229e"
     },
     {
       "id": "vicetuner",
