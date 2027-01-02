@@ -97,27 +97,27 @@
       "id": "nexhen-ps5",
       "name": "nexHEN (PS5)",
       "filename": "nexhen-ps5.elf",
-      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf",
-      "version": "v1.50",
-      "last_update": "2026-12-25",
+      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v2.00/nexHEN-PS5.elf",
+      "version": "v2.00",
+      "last_update": "2027-01-02",
       "description": "PS5 homebrew enabler with native toolbox, instant plugins, and patches.",
       "category": "System & Jailbreak",
       "author": "ItsJokerZz",
       "icon_key": "HEN",
-      "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04"
+      "checksum": "68c074a08ac87c850c8e875e790798c7efc0d2e5a5e39e26e298f558e4e0aa8e"
     },
     {
       "id": "flan-saves",
       "name": "Flan Saves",
       "filename": "flan-saves.elf",
-      "url": "https://github.com/0xFlan/flan-saves/releases/download/v1.7.1/flan-saves.elf",
-      "version": "v1.7.1",
-      "last_update": "2026-12-31",
+      "url": "https://github.com/0xFlan/flan-saves/releases/download/v1.7.2/flan-saves.elf",
+      "version": "v1.7.2",
+      "last_update": "2027-01-01",
       "description": "PS5 save manager and USB save installer payload.",
       "category": "Utilities",
       "author": "0xFlan",
       "icon_key": "flan-saves",
-      "checksum": "436a1c8ec025ff66668fc2512f8cff5142eca97933bb2aa6a147fc7975c9229e"
+      "checksum": "62a4ef84aa9fab52415935a34e200ef5cbd2283b30ea71ca97baa902cd7974c6"
     },
     {
       "id": "vicetuner",
